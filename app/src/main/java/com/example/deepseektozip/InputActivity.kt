@@ -44,8 +44,7 @@ class InputActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityInputBinding.inflate(layoutInflater)
         setContentView(binding.root)
-
-        binding.editTextResponse.isSuggestionsEnabled = false
+        binding.editTextResponse.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
         binding.editTextResponse.setHorizontallyScrolling(false)
 
         projectId = intent.getStringExtra("project_id") ?: run {
